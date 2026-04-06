@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: rental-system-backend
+  profiles:
+    active: dev
+  jackson:
+    time-zone: Asia/Shanghai
+    date-format: yyyy-MM-dd HH:mm:ss
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 30MB
+
+server:
+  port: 8080
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: auto
+
+app:
+  jwt:
+    secret: ${APP_JWT_SECRET:change-this-secret-before-production-use-1234567890-change-me}
+    expires-in-seconds: 7200
+  bootstrap:
+    admin:
+      enabled: ${APP_BOOTSTRAP_ADMIN_ENABLED:true}
+      username: ${APP_BOOTSTRAP_ADMIN_USERNAME:admin}
+      password: ${APP_BOOTSTRAP_ADMIN_PASSWORD:admin123456}
+      role: ${APP_BOOTSTRAP_ADMIN_ROLE:ADMIN}
+  storage:
+    upload-dir: ./uploads

@@ -1,0 +1,1 @@
+import{h as t}from"./index-D1nbvqlP.js";async function a(){return(await t.get("/admin/properties")).data}async function o(e){return(await t.post("/admin/properties",e)).data}async function p(e,r){return(await t.put(`/admin/properties/${e}`,r)).data}async function i(e){return(await t.delete(`/admin/properties/${e}`)).data}export{o as c,i as d,a as g,p as u};

@@ -1,0 +1,4 @@
+com\rental\system\modules\utility\service\UtilityServiceTest.class
+com\rental\system\modules\receivable\service\ReceivableServiceTest.class
+com\rental\system\modules\lease\service\LeaseServiceTest.class
+com\rental\system\modules\room\service\RoomServiceTest.class
